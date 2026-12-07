@@ -1,0 +1,17 @@
+# Environment variables and local credentials
+.env
+.env.*
+!.env.example
+
+# Local logs and generated output
+*.log
+**/target/
+
+# IDE and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Frontend is kept local for the presentation and is not published to GitHub
+/frontend/
